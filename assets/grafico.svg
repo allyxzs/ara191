@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" role="img" aria-label="Material por tipo de peça">
+<rect width="880" height="400" fill="#14100a"/>
+<text x="40" y="46" font-family="sans-serif" font-size="24" font-weight="700" fill="#fdf6e3">ARA 191 · quanto vale cada peça (posição inicial)</text>
+<text x="40" y="74" font-family="sans-serif" font-size="15" fill="#cbb98a">pontos de material somando as duas cores · peão 1 · cavalo/bispo 3 · torre 5 · dama 9</text>
+<text x="40" y="125" font-family="sans-serif" font-size="16" fill="#f3e9cf">peões (16)</text>
+<rect x="230" y="104" width="416" height="28" rx="14" fill="#d4a017"/>
+<text x="658" y="124" font-family="sans-serif" font-size="16" font-weight="700" fill="#fdf6e3">16 pts</text>
+<text x="40" y="179" font-family="sans-serif" font-size="16" fill="#f3e9cf">cavalos (4)</text>
+<rect x="230" y="158" width="312" height="28" rx="14" fill="#d4a017"/>
+<text x="554" y="178" font-family="sans-serif" font-size="16" font-weight="700" fill="#fdf6e3">12 pts</text>
+<text x="40" y="233" font-family="sans-serif" font-size="16" fill="#f3e9cf">bispos (4)</text>
+<rect x="230" y="212" width="312" height="28" rx="14" fill="#d4a017"/>
+<text x="554" y="232" font-family="sans-serif" font-size="16" font-weight="700" fill="#fdf6e3">12 pts</text>
+<text x="40" y="287" font-family="sans-serif" font-size="16" fill="#f3e9cf">torres (4)</text>
+<rect x="230" y="266" width="520" height="28" rx="14" fill="#d4a017"/>
+<text x="762" y="286" font-family="sans-serif" font-size="16" font-weight="700" fill="#fdf6e3">20 pts</text>
+<text x="40" y="341" font-family="sans-serif" font-size="16" fill="#f3e9cf">damas (2)</text>
+<rect x="230" y="320" width="468" height="28" rx="14" fill="#d4a017"/>
+<text x="710" y="340" font-family="sans-serif" font-size="16" font-weight="700" fill="#fdf6e3">18 pts</text>
+</svg>
