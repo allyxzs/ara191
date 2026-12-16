@@ -1,0 +1,10 @@
+#!/bin/sh
+# Lançador do ARA 191 — usa o binário de release se existir; senão compila com cargo.
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara191"
+if [ -x "$BIN" ]; then
+  exec "$BIN" "$@"
+fi
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
